@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the book below."
+title: "Medical AI Tutorial: Companion Code for Hands-On Medical Imaging AI Research"
+type: software
+version: 1.0.0
+date-released: 2026-12-02
+authors:
+  - family-names: Cho
+    given-names: Sangwook
+    affiliation: "Department of Biomedical Systems Informatics, Yonsei University College of Medicine"
+  - family-names: Choi
+    given-names: Yewon
+    affiliation: "Department of Integrative Medicine, Yonsei University College of Medicine"
+    orcid: "https://orcid.org/0000-0002-0988-758X"
+repository-code: "https://github.com/yeong22/medical-ai-tutorial"
+url: "https://wikidocs.net/book/10449"
+license: Apache-2.0
+abstract: "Jupyter notebooks with the example code of the Korean book 의료영상 AI 연구 실전 (Hands-On Medical Imaging AI Research), one notebook per chapter."
+keywords:
+  - medical imaging
+  - medical AI
+  - radiomics
+  - PyRadiomics
+  - DICOM
+  - SimpleITK
+  - machine learning
+  - SHAP
+  - survival analysis
+  - Jupyter notebook
+  - tutorial
+preferred-citation:
+  type: book
+  title: "의료영상 AI 연구 실전: 개발환경 구축부터 논문 작성까지"
+  authors:
+    - family-names: Cho
+      given-names: Sangwook
+    - family-names: Choi
+      given-names: Yewon
+      orcid: "https://orcid.org/0000-0002-0988-758X"
+  publisher:
+    name: WikiDocs
+  year: 2026
+  isbn: "979-11-23132-29-7"
+  url: "https://wikidocs.net/book/10449"
+  languages:
+    - ko
+  notes: "English title (translation): Hands-On Medical Imaging AI Research: From Environment Setup to Manuscript Preparation"

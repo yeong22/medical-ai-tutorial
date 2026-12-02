@@ -1,0 +1,50 @@
+{
+  "title": "Medical AI Tutorial: Companion Code for Hands-On Medical Imaging AI Research",
+  "upload_type": "software",
+  "description": "<p>Jupyter notebooks with the example code of the Korean book 의료영상 AI 연구 실전: 개발환경 구축부터 논문 작성까지 (English title, translated: Hands-On Medical Imaging AI Research: From Environment Setup to Manuscript Preparation) by Sangwook Cho and Yewon Choi, WikiDocs, 2026, ISBN 979-11-23132-29-7. The book can be read free of charge at https://wikidocs.net/book/10449.</p><p>There is one notebook per chapter, 52 in all. The code is copied from the book without changes. It covers Python basics, clinical table data with pandas, text data, image processing with NumPy and OpenCV, DICOM and NIfTI images with SimpleITK, radiomics with PyRadiomics, machine learning with scikit-learn and PyCaret, SHAP, and five applied problems (radiomics, image classification, image regression, segmentation and survival analysis). The explanations are in Korean in the book. Data files are not included; the book says where to download each dataset.</p><p>This record archives the code only. The book text stays on WikiDocs. Please cite the book if you use this code.</p>",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "kor",
+  "version": "1.0.0",
+  "creators": [
+    {"name": "Cho, Sangwook", "affiliation": "Department of Biomedical Systems Informatics, Yonsei University College of Medicine"},
+    {"name": "Choi, Yewon", "affiliation": "Department of Integrative Medicine, Yonsei University College of Medicine", "orcid": "0000-0002-0988-758X"}
+  ],
+  "keywords": [
+    "medical imaging",
+    "medical AI",
+    "radiomics",
+    "PyRadiomics",
+    "DICOM",
+    "NIfTI",
+    "SimpleITK",
+    "OpenCV",
+    "machine learning",
+    "explainable AI",
+    "SHAP",
+    "survival analysis",
+    "Jupyter notebook",
+    "tutorial",
+    "Korean"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "979-11-23132-29-7",
+      "relation": "isSupplementTo",
+      "scheme": "isbn",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "https://wikidocs.net/book/10449",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "https://github.com/yeong22/medical-ai-tutorial",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ]
+}

@@ -22,6 +22,8 @@ Code for a free Korean online book on medical imaging AI research. One Jupyter n
 https://wikidocs.net/book/10449
 
 ## 새소식
+**2026.12.02** - 전자책 ISBN과 인용 방법을 추가했습니다.
+
 **2026.11.24** - 저장소를 열었습니다.
 
 ## 파일 구성
@@ -166,7 +168,26 @@ $ jupyter notebook
 * [VII부 Dataset소개](https://wikidocs.net/209334) - 당뇨병, 유방암, 암 유전자 표현, 의료 보험
 
 ## 전자책
-Day마다 끝에 있는 '오늘의 문제' 해답과 VIII부 응용 5문제 해설은 전자책에 싣습니다. 전자책은 지금 출간 준비 중입니다.
+Day마다 끝에 있는 '오늘의 문제' 해답과 VIII부 응용 5문제 해설은 전자책에 싣습니다. 전자책(PDF)은 [위키독스](https://wikidocs.net/buy/ebook/10449)에서 살 수 있습니다. ISBN 979-11-23132-29-7
+
+## 인용
+이 코드를 쓰셨다면 책을 인용해 주세요.
+
+조상욱, 최예원 (2026). 의료영상 AI 연구 실전: 개발환경 구축부터 논문 작성까지. 위키독스. ISBN 979-11-23132-29-7.
+
+Cho, S., & Choi, Y. (2026). Hands-On Medical Imaging AI Research: From Environment Setup to Manuscript Preparation [in Korean]. WikiDocs. ISBN 979-11-23132-29-7. https://wikidocs.net/book/10449
+
+```bibtex
+@book{cho2026medicalimagingai,
+  author    = {Cho, Sangwook and Choi, Yewon},
+  title     = {의료영상 {AI} 연구 실전: 개발환경 구축부터 논문 작성까지},
+  publisher = {WikiDocs},
+  year      = {2026},
+  isbn      = {979-11-23132-29-7},
+  url       = {https://wikidocs.net/book/10449},
+  note      = {In Korean. English title: Hands-On Medical Imaging AI Research: From Environment Setup to Manuscript Preparation}
+}
+```
 
 ## 라이선스
 이 저장소의 소스 코드는 [Apache License 2.0](LICENSE)을 따릅니다. 책 본문의 글과 그림은 위키독스에 표시한 대로 CC BY-NC-ND입니다.
